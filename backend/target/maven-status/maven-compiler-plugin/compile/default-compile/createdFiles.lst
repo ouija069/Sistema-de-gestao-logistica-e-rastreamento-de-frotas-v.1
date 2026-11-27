@@ -1,0 +1,16 @@
+br\com\portolog\api\MaintenanceController.class
+br\com\portolog\domain\LoadingWindow.class
+br\com\portolog\PortoLogApplication.class
+br\com\portolog\domain\Maintenance.class
+br\com\portolog\config\SecurityConfig.class
+br\com\portolog\repository\MaintenanceRepository.class
+br\com\portolog\repository\VehicleRepository.class
+br\com\portolog\api\LoadingWindowController.class
+br\com\portolog\config\DataInitializer.class
+br\com\portolog\api\LocationRequest.class
+br\com\portolog\api\VehicleRequest.class
+br\com\portolog\repository\LoadingWindowRepository.class
+br\com\portolog\api\LoadingWindowController$StatusRequest.class
+br\com\portolog\api\VehicleController.class
+br\com\portolog\domain\Vehicle.class
+br\com\portolog\api\LoadingWindowRequest.class

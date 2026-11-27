@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: portolog-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: JAVA_TOOL_OPTIONS
+        value: -XX:+UseContainerSupport
+      - key: DATABASE_URL
+        fromDatabase:
+          name: portolog-db
+          property: connectionString
+
+  - type: web
+    name: portolog
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://portolog-api.onrender.com/api
+
+databases:
+  - name: portolog-db
+    plan: free
